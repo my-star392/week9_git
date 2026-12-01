@@ -12,10 +12,10 @@ library(RCodingSupport)
 library(ggplot2)
 
 # keep the weeks for one district
-one_district <- testing_weekly[testing_weekly$district == "Lusenga", ]
+one_district <- testing_weekly[testing_weekly$district == "Tendaji", ]
 
 # weekly cases over time
 p <- ggplot(one_district, aes(x = week_start, y = cases)) +
   geom_line()+
-  labs(title = "Weekly malaria cases in Lusenga")
+  labs(title = "Weekly malaria cases in Tendaji")
 print(p)
