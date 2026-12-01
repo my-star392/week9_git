@@ -17,5 +17,6 @@ one_district <- testing_weekly[testing_weekly$district == "Tendaji", ]
 # weekly cases over time
 p <- ggplot(one_district, aes(x = week_start, y = cases)) +
   geom_line()+
-  labs(title = "Weekly malaria cases in Tendaji")
+  labs(title = "Weekly malaria cases in Tendaji")+
+  theme_minimal()
 print(p)
